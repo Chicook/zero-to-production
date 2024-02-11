@@ -1,3 +1,5 @@
 /target
 .idea
 tags
+config.bat
+node_modules
